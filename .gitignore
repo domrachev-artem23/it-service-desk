@@ -1,0 +1,26 @@
+# Python
+backend/.venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Окружение и секреты
+backend/.env
+.env
+*.env
+
+# Резервные копии курса
+.course-backups/
+
+# Базы данных (если есть локальные файлы)
+*.sqlite
+*.db
+
+# Логи и системные файлы
+*.log
+.DS_Store
+Thumbs.db
